@@ -1,4 +1,4 @@
-﻿/*********************************************************************************************\
+﻿/******************************************************************************
  * Programación 1. Práctica 6
  * Autores: Miguel Ángel Latre
  * Modificado por: ¡¡¡PON AQUÍ TU NOMBRE!!!
@@ -7,7 +7,7 @@
  *          almacenan la información disponible sobre estaciones de tren y que permiten
  *          contabilizar el número de paradas programadas en cada estación.
  * Licencia: CC BY-NC-SA 4.0
-\*********************************************************************************************/
+ *****************************************************************************/
 
 #pragma once 
 #include <string>

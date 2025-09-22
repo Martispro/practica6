@@ -1,4 +1,4 @@
-/*********************************************************************************************\
+/******************************************************************************
  * Programación 1. Práctica 6
  * Autor: Miguel Ángel Latre Abadía
  * Última revisión: 22 de noviembre de 2024
@@ -8,7 +8,7 @@
  *          rutas de acceso a los ficheros "stop_times.txt" y "stops.txt" relativas al
  *          directorio de ejecución del proyecto.
  * Licencia: CC BY-NC-SA 4.0
-\*********************************************************************************************/
+ *****************************************************************************/
 
 #pragma once
 
