@@ -74,10 +74,34 @@
             "problemMatcher": [
                 "$gcc"
             ],
+        },
+        {
+            "label": "Compilar «itinerario»",
+            "type": "shell",
+            "command": "make",
+            "args": [
+                "itinerario"
+            ],
+            "problemMatcher": [
+                "$gcc"
+            ],
             "group": {
                 "kind": "build",
                 "isDefault": true
             }
+        },
+        {
+            "label": "Ejecutar «itinerario»",
+            "type": "shell",
+            "command": "bin/itinerario",
+            "windows": {
+                "command": "cmd",
+                "args": ["/c", "chcp 65001 && bin\\itinerario.exe"]
+            },
+            "dependsOn": "Compilar «itinerario»",
+            "problemMatcher": [
+                "$gcc"
+            ],
         },
         {
             "label": "Limpiar resultados de compilación",
