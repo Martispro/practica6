@@ -33,9 +33,10 @@ struct ParadaProgramada {
  *       terminan los datos del fichero en dicho intento, almacena en los
  *       campos adecuados del parámetro «parada» el código de servicio, la hora
  *       de llegada, la hora de salida, el código de la estación y el orden de
- *       parada que aparecen reflejadas en la línea leída.
- *       Devuelve «true» si no se han terminado los datos del fichero en el
- *       intento de lectura y «false» en caso contrario.
+ *       parada que aparecen reflejadas en la línea leída. Deja el flujo «f» en
+ *       disposición de leer desde el principio de la siguiente línea a la
+ *       leída. Devuelve «true» si no se han terminado los datos del fichero en
+ *       el intento de lectura y «false» en caso contrario.
  */
 bool leerParadaProgramada(istream &f, ParadaProgramada &parada);
 
