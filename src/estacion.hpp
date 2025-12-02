@@ -39,7 +39,7 @@ struct Estacion {
  *       número de estaciones copiadas en el vector «estaciones» y al parámetro
  *       «lecturaOk» el valor «true». Si el fichero «nombreFichero» no existe,
  *       escribe un mensaje de error en «cerr» para informar de ello al
- *       estacion y asigna al parámetro «ok» el valor «false».
+ *       usuario y asigna al parámetro «ok» el valor «false».
  */
 void leerEstaciones(const string nombreFichero,
                     Estacion estaciones[], unsigned &numEstaciones, bool &lecturaOk);
