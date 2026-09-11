@@ -16,7 +16,7 @@ using namespace std;
 /*
  * Máximo número de estaciones
  */
-const int MAX_NUM_ESTACIONES = 1000;
+const unsigned MAX_NUM_ESTACIONES = 1000;
 
 
 struct Estacion {
