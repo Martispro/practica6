@@ -1,7 +1,6 @@
 /******************************************************************************
  * Programación 1. Práctica 6
  * Autor: Miguel Ángel Latre Abadía
- * Última revisión: 18 de noviembre de 2025
  * Resumen: Fichero de interfaz «pedir-directorio.hpp» de un módulo que declara
  *          un procedimiento denominado «pedirDirectorio» que facilita la labor
  *          de convertir el nombre de la carpeta que contiene los datos con los

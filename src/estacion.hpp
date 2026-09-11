@@ -2,7 +2,6 @@
  * Programación 1. Práctica 6
  * Autores: Miguel Ángel Latre
  * Modificado por: ¡¡¡PON AQUÍ TU NOMBRE!!!
- * Última revisión: ¡¡¡!!!
  * Resumen: Fichero de interfaz «estacion.hpp» de un módulo para trabajar con
  *          registros que almacenan la información disponible sobre estaciones
  *          de tren y que permiten contabilizar el número de paradas
